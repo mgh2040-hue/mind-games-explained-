@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Games Explained</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+            color: #111;
+            background: #fff;
+            line-height: 1.6;
+        }
+
+        nav {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 3px solid #FF6B6B;
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #fff5f5 0%, #fff0f7 100%);
+            z-index: 100;
+        }
+
+        nav a {
+            color: #FF6B6B;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #4ECDC4;
+            transform: scale(1.1);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem;
+            line-height: 1.2;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 50%, #FFE66D 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 3rem 0 1.5rem;
+            color: #FF6B6B;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.8rem;
+            color: #4ECDC4;
+        }
+
+        h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 0.5rem 0;
+            color: #FF6B6B;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: 600;
+        }
+
+        a.btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            margin: 0.5rem 0.5rem 0.5rem 0;
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        a.btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+        }
+
+        a.btn.secondary {
+            background: linear-gradient(135deg, #4ECDC4 0%, #44B0AA 100%);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(78, 205, 196, 0.3);
+        }
+
+        a.btn.secondary:hover {
+            box-shadow: 0 6px 20px rgba(78, 205, 196, 0.4);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        .section {
+            margin: 4rem 0;
+            padding: 2rem 0;
+            border-top: 3px solid #FFE66D;
+        }
+
+        .section:first-child {
+            border-top: none;
+            padding-top: 0;
+        }
+
+        .stat-box {
+            background: linear-gradient(135deg, #FFF5F5 0%, #F0FFFD 100%);
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #FFE66D;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #FF6B6B;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #4ECDC4;
+            margin-top: 0.3rem;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #FFF5F5 0%, #F0FFFD 100%);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 5px solid #FF6B6B;
+            border-radius: 8px;
+        }
+
+        .highlight-box p {
+            margin: 0;
+        }
+
+        .image-container {
+            margin: 2rem 0;
+            text-align: center;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 0;
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.2);
+            transition: all 0.3s;
+        }
+
+        .image-container img:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(78, 205, 196, 0.3);
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #FF6B6B;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            border-left: 5px solid #4ECDC4;
+            background: linear-gradient(135deg, #F0FFFD 0%, #FFF5F5 100%);
+            border-radius: 8px;
+            font-size: 1.1rem;
+        }
+
+        .quote-author {
+            font-style: normal;
+            font-weight: 600;
+            margin-top: 0.5rem;
+            color: #4ECDC4;
+        }
+
+        .credentials {
+            background: linear-gradient(135deg, #FFF5F5 0%, #F0FFFD 100%);
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            border: 2px solid #FFE66D;
+        }
+
+        .credentials h4 {
+            margin-top: 0;
+            color: #FF6B6B;
+        }
+
+        .credentials ul {
+            margin-bottom: 0;
+        }
+
+        .social-links {
+            margin: 2rem 0;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            padding: 0.6rem 1.2rem;
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .social-links a:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #4ECDC4 0%, #44B0AA 100%);
+            box-shadow: 0 6px 20px rgba(78, 205, 196, 0.4);
+        }
+
+        footer {
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #FF6B6B 0%, #FFE66D 50%, #4ECDC4 100%);
+            margin: 3rem 0;
+        }
+
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            nav a {
+                margin: 0 0.75rem;
+                font-size: 0.85rem;
+            }
+
+            .container {
+                padding: 1.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#who">Who It's For</a>
+        <a href="https://www.instagram.com/mindgameexplained/">Instagram</a>
+    </nav>
+
+    <div class="container">
+        <!-- SOCIAL LINKS AT TOP -->
+        <div class="social-links" style="justify-content: center; margin-bottom: 2rem;">
+            <a href="https://www.instagram.com/mindgameexplained/">📱 @mindgameexplained</a>
+            <a href="https://open.spotify.com/show/33At980PrVxHLvnewEtNfZ?si=dRd3uBw-TZyzNzp_lYsvOA">🎵 Listen on Spotify</a>
+            <a href="https://www.tiktok.com/@merhilmayer">🎬 TikTok</a>
+        </div>
+
+        <!-- PODCAST SECTION - FROM FIRST WEBSITE (UNCHANGED) -->
+        <section id="podcast" class="section">
+            <h1>Where sport psychology meets <em>AI</em></h1>
+            <p class="subtitle">An educational podcast helping athletes and sport psychology professionals navigate the rapidly growing world of AI mental training apps — safely and effectively.</p>
+
+            <p>
+                <a href="https://open.spotify.com/show/33At980PrVxHLvnewEtNfZ?si=dRd3uBw-TZyzNzp_lYsvOA" class="btn">Listen on Spotify</a>
+                <a href="https://www.instagram.com/mindgameexplained/" class="btn secondary">Follow on Instagram →</a>
+            </p>
+
+            <div class="highlight-box">
+                <p><strong>Now streaming</strong></p>
+                <p><strong>Mind Games Explained</strong></p>
+                <p><strong>AI & sport psychology — decoded</strong></p>
+            </div>
+
+            <p style="text-align: center; margin: 1.5rem 0; color: #666; font-size: 0.95rem;">
+                📻 Spotify • 📅 Weekly episodes • 🆓 Free<br>
+                4 Foundation episodes • Weekly app reviews
+            </p>
+
+            <h2>Meet the host</h2>
+            <h3 style="margin-top: 0;">Built by someone who lives this</h3>
+
+            <p>This podcast was created by a <strong>D1 athlete at the University of Miami</strong> and psychology student who has used these AI sport psychology apps firsthand — and felt the confusion that comes with not knowing whether to trust them.</p>
+
+            <p>With a background in competitive sport and a <strong>Master's in Clinical Mental Health Counseling</strong> underway at Rollins College, the perspective here comes from both sides of the conversation.</p>
+
+            <h2>The problem</h2>
+            <h3>A growing world, with very little guidance</h3>
+
+            <p>Athletes and sport psychologists are navigating a <strong>rapidly growing world of AI mental training apps</strong> — and most people don't know how to use them safely or effectively.</p>
+
+            <p>Many athletes misunderstand these tools as direct coaching rather than reflection support. Many professionals don't know which apps are worth recommending to clients.</p>
+
+            <p>The gap between <strong>technology and real guidance</strong> is widening. Mind Games Explained exists to close it.</p>
+
+            <h4>Overwhelmed athletes</h4>
+            <p>Too many apps, too little clarity on what actually helps mental performance training.</p>
+
+            <h4>Uncertain professionals</h4>
+            <p>Sport psychologists unsure how to evaluate or integrate AI tools into their practice.</p>
+
+            <h4>Risk of misuse</h4>
+            <p>Apps used as replacements for real mental health support — rather than supplements to it.</p>
+
+            <h2>What we cover</h2>
+            <h3>Four things we do every week</h3>
+
+            <h4>01. How AI mental training apps actually work</h4>
+            <p>We break down the technology so athletes and professionals understand what they're using — and why it matters.</p>
+
+            <h4>02. Weekly reviews of sport psychology apps</h4>
+            <p>Honest, in-depth reviews. What works, what doesn't, who it's best for, and what the research says.</p>
+
+            <h4>03. When apps help — and when they don't</h4>
+            <p>Clear criteria for deciding when a digital tool is useful versus when to seek professional support.</p>
+
+            <h4>04. Guidance for athletes and professionals</h4>
+            <p>Whether you're competing or advising, every episode speaks directly to your needs.</p>
+
+            <div class="quote">
+                "Mental training relies on trust, personalization, and human connection — things no app can fully replace."
+                <div class="quote-author">— Mind Games Explained</div>
+            </div>
+        </section>
+
+        <!-- EPISODES SECTION -->
+        <section id="episodes" class="section">
+            <h2>Episodes</h2>
+            <h3>Available now</h3>
+
+            <h4>01 • Foundation</h4>
+            <p><strong>What is AI in sport psychology? A beginner's guide</strong></p>
+
+            <h4>02 • Foundation</h4>
+            <p><strong>Reflection vs. coaching — understanding the difference</strong></p>
+
+            <h4>03 • App Review</h4>
+            <p><strong>Perform Reflectively app — a full training week review</strong></p>
+
+            <h4>04 • Foundation</h4>
+            <p><strong>Perform — When to use an app and when to call a professional</strong></p>
+        </section>
+
+        <!-- WHO IT'S FOR SECTION -->
+        <section id="who" class="section">
+            <h2>Who it's for</h2>
+            <h3>Built for two audiences</h3>
+
+            <h4>Athletes</h4>
+            <ul>
+                <li>Understand what AI apps can and can't do for your mindset</li>
+                <li>Get honest reviews before downloading anything</li>
+                <li>Build a smarter mental routine between sessions</li>
+                <li>Know when it's time to reach out to a professional</li>
+            </ul>
+
+            <h4>Sport psychology professionals</h4>
+            <ul>
+                <li>Stay current on AI tools your clients may be using</li>
+                <li>Get evidence-informed breakdowns of each app</li>
+                <li>Learn how to guide clients on responsible app use</li>
+                <li>Understand where technology supports — and where it risks replacing — your work</li>
+            </ul>
+
+            <h2>Follow along</h2>
+            <p>Weekly posts on AI tools, app reviews, and mental performance insights.</p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ABOUT MEREDITH - AT BOTTOM -->
+        <section id="about" class="section">
+            <h1>About Meredith</h1>
+            <p class="subtitle">Mental training for D1 athletes</p>
+
+            <p><strong>I'm Meredith, a 4x national Canadian champion rower at University of Miami.</strong> I've worked with sports psychologists to build real mental training tools that work. Now I'm sharing them on a podcast — for athletes, coaches, and anyone grinding at a high level.</p>
+
+            <h2>About me</h2>
+
+            <p>I'm a Division 1 rower at the University of Miami and a 4x National Canadian Champion. My athletic journey taught me that success isn't just about what happens on the water—it's about building the mental resilience that carries you through everything.</p>
+
+            <p>For years, I've worked with sports psychologists to develop real mental training techniques. Not motivational Instagram quotes. Actual psychological tools that work when you're under pressure.</p>
+
+            <p>As a Mental Health Ambassador at Miami, I'm committed to breaking stigma around mental health in college athletics. I work with student-athletes to show them that seeking support isn't weakness—it's strategy.</p>
+
+            <p>I represent Canada on the national rowing team. I create honest content on TikTok about D1 life. And now I'm launching this podcast to share what I've learned with other athletes.</p>
+
+            <h3>Built by someone who lives this</h3>
+            <div class="credentials">
+                <ul>
+                    <li>D1 athlete — University of Miami</li>
+                    <li>4x National Canadian Champion Rower</li>
+                    <li>Canadian National Team</li>
+                    <li>Mental Health Ambassador</li>
+                    <li>Works with sports psychologists</li>
+                </ul>
+            </div>
+
+            <h3>Education</h3>
+            <div class="credentials">
+                <ul>
+                    <li>Bachelor's Degree in Psychology — University of Miami</li>
+                    <li>Sport Medicine Minor</li>
+                    <li>Master's in Clinical Mental Health Counseling — Rollins College</li>
+                    <li>Concentration in Neuroscience & Sports Psychology</li>
+                </ul>
+            </div>
+
+            <div class="image-container">
+                <img src="IMG_5752.JPG" alt="Meredith - Miami Athletics">
+                <img src="IMG_6608.jpg" alt="Meredith - Rowing Trophy">
+            </div>
+
+            <h3 style="margin-top: 2rem;">Follow & Listen</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0;">
+                <div style="background: linear-gradient(135deg, #E1306C 0%, #C13584 100%); padding: 2rem; border-radius: 12px; text-align: center; color: white;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📷</div>
+                    <h4 style="color: white; margin-bottom: 0.5rem;">Instagram</h4>
+                    <p style="color: rgba(255,255,255,0.9); margin: 0;">@mindgameexplained</p>
+                    <a href="https://www.instagram.com/mindgameexplained/" style="display: inline-block; margin-top: 1rem; padding: 0.6rem 1.5rem; background: white; color: #E1306C; text-decoration: none; border-radius: 20px; font-weight: 600; transition: all 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Follow Now</a>
+                </div>
+                <div style="background: linear-gradient(135deg, #1DB954 0%, #1ed760 100%); padding: 2rem; border-radius: 12px; text-align: center; color: white;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎵</div>
+                    <h4 style="color: white; margin-bottom: 0.5rem;">Spotify Podcast</h4>
+                    <p style="color: rgba(255,255,255,0.9); margin: 0;">Mind Games Explained</p>
+                    <a href="https://open.spotify.com/show/33At980PrVxHLvnewEtNfZ?si=dRd3uBw-TZyzNzp_lYsvOA" style="display: inline-block; margin-top: 1rem; padding: 0.6rem 1.5rem; background: white; color: #1DB954; text-decoration: none; border-radius: 20px; font-weight: 600; transition: all 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Listen Now</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Mind Games Explained | AI & Sport Psychology Podcast | 2025</p>
+    </footer>
+</body>
+</html>
